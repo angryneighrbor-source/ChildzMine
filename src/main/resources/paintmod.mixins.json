@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "ru.paintmod.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["BlockStateMixin", "BlockMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

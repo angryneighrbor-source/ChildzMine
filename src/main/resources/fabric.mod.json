@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "paintmod",
+  "version": "1.2.0",
+  "name": "Paint Brush",
+  "environment": "*",
+  "mixins": ["paintmod.mixins.json"],
+  "entrypoints": {
+    "main": ["ru.paintmod.PaintMod"],
+    "client": ["ru.paintmod.PaintClient"]
+  },
+  "depends": { "minecraft": "1.14.4", "fabricloader": ">=0.9.0", "fabric": "*" }
+}
